@@ -1,7 +1,7 @@
 url: $COMPASS_API/health
-status: down
-code: 404
-responseTime: 109
-lastUpdated: 2026-12-06T19:51:44.000Z
+status: up
+code: 200
+responseTime: 138
+lastUpdated: 2026-12-06T19:57:19.496Z
 startTime: 2025-07-23T12:06:24.115Z
 generator: Upptime <https://github.com/upptime/upptime>
